@@ -1,5 +1,5 @@
 # Welcome to the ESA Summer of Code in Space 2019 - Idea List
-[Department of Radiation Dosimetry of the Nuclear Physics Institute of the Czech Academy of Sciences](http://www.odz.ujf.cas.cz/)
+[Department of Radiation Dosimetry of the Nuclear Physics Institute of the Czech Academy of Sciences](http://www.ujf.cas.cz/en/departments/department-of-radiation-dosimetry/index.html)
 ![SOCIS](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SOCIS_2019/master/src/esa_socis_logo.png)
 
 ***
