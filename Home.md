@@ -22,7 +22,7 @@ Figure 3: Ambient Doserate measured by dosimeter on board aircraft.
 Figure 4: Example of deviation in data measured on board aircraft (Liulin) in comparison with on ground data from Neutron Monitor (NM LMKS).
 
 ## Task for a student in SOCIS program
-Student task is to develop software for evaluation data from AIRDOS and SPACEDOS. The on-line database will be further used for the Space Weather alert system based on Artificial Intelligence.
+Student task is to develop software for reception and evaluation data from AIRDOS and SPACEDOS. The on-line database will be further used for the Space Weather alert system based on Artificial Intelligence.
 
 ### Requirements
 - Python
