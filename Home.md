@@ -3,11 +3,11 @@
 ![SOCIS](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SOCIS_2019/master/src/esa_socis_logo.png)
 
 ***
-## Title: Development of Software for evaluation data from Cosmic Ray Detectors AIRDOS and SPACEDOS
+## Title: Development of software for evaluation data from cosmic ray detectors AIRDOS and SPACEDOS
 
-## Brief description of problem
+## Brief description of the problem
 
-AIRDOS/SPACEDOS (Fig. 1 and Fig. 2) are Open Source detectors of cosmic rays used for measurement onboard aircraft and spacecraft. Measured data contains information on energy deposition spectra that are used for calculation of absorbed dose in Silicon which is by calibration converted to the dosimetric quantities for evaluation of radiation risk of aircraft/spacecraft crew (Fig. 3). Further, measurements onboard aircraft/spacecraft enables us to study the regular and irregular fluctuations of cosmic rays caused by the space weather (Fig. 4). In contrast to on-ground continuous measurements, the advantage of in-flight measurements is that the measured data are obtained above a significant shielding layer of air.
+AIRDOS/SPACEDOS (Fig. 1 and Fig. 2) are open source detectors of cosmic rays used for measurement on board aircraft and spacecraft. Measured data contains information on energy deposition spectra that are used for calculation of absorbed dose in Silicon which is by calibration converted to the dosimetric quantities for evaluation of radiation risk of aircraft/spacecraft crew (Fig. 3). Further, measurements on board aircraft/spacecraft enables us to study the regular and irregular fluctuations of cosmic rays caused by the space weather (Fig. 4). In contrast to on-ground continuous measurements, the advantage of in-flight measurements is that the measured data are obtained above a significant shielding layer of air.
 
 ![AIRDOS](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SOCIS_2019/master/src/AIRDOS01A_box_front.JPG)
 Figure 1: AIRDOS dosimeter.
