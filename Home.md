@@ -21,16 +21,49 @@ Figure 3: Ambient Doserate measured by dosimeter on board aircraft.
 ![Forbush Decrease](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SOCIS_2019/master/src/FD.png)
 Figure 4: Example of deviation in data measured on board aircraft (Liulin) in comparison with on ground data from Neutron Monitor (NM LMKS).
 
-## Task for a student in SOCIS program
-Student task is to develop software for reception and evaluation data from AIRDOS and SPACEDOS. The on-line database will be further used for the Space Weather alert system based on Artificial Intelligence.
-
 ### Requirements
 - Python
 - Experience/knowledge of Artificial Intelligence
 - Experience with data evaluation
 
+# Task description
+Goal of the work is to develop software for intelligent automated fusion of GPS and dosimetric data acquired by AIRDOS and SPACEDOS detectors during aircraft or space flights and subsequent automatic analysis of the data.
+
+The code shall preferably be written in Python 3 language and shall include tests and documentation. 
+
+# Data retrieval and parsing
+## Dosimetry data sources
+Two types of radiation detectors are utilised for the measurements of radiation field onboard aircraft – AIRDOS F, AIRDOS G. 
+Data recorded by the detector are complemented by following information manually written down by the operator:
+* Date and time of power on (in UTC)
+* Date and time of power off (in UTC) or date and time of detector retrieval if battery is exhausted prior to power off.
+* Aircraft identifier
+
+### AIRDOS F
+The AIRDOS F detector does not have a GPS receiver. Text data file is provided that holds one line for each period of dosimetric measurements. Each line contains time from power on; the time drifts during the course of the measurement.
+
+### AIRDOS G
+Same data are provided, plus the data stream includes NMEA sentences from the GPS receiver where available.
+
+## Position/trajectory information from ADS-B
+Aircraft identifier and date of power on/off shall be used to retrieve flight data recorded by ADS-B receivers participating in the FlightAware and Flightradar24 projects for all flights of the aircraft in the power-on/retrieval time period.
+
+# Automatic fusion and processing 
+Key part of this work is automated augmentation of the dosimetric data by date/time and position information and subsequently validation and analysis of the resulting data set.
+
+This will include:
+* Tagging of on-the-ground and in-flight periods in the dosimetric data.
+* Matching of the in-flight periods to the flight trajectory and absolute date/time data from GPS and ADS-B databases. 
+* Validation of the data and identification of cases where manual inspection will be required (e.g. the abnormality can not be automatically identified). In some cases, the ADS-B data, GPS data or even the radiation detector data might be corrupted, invalid or unavailable. This shall be accounted for. 
+* Vertical cutoff rigidity shall be computed for every record.
+* Dosimetric variables shall be evaluated for valid data. These are simply computed from the detector-recorded data using provided procedures.
+* For every single flight, data shall be written out with the detector-recorded data augmented by dosimetric variables, position, vertical rigidity, date/time information and tag describing validation result of the data record.
+
 ## Expected results
-Scripts for obtaining dosimetric values from measured data will be developed. This scripts will be connected to a database of all measurements. 
+
+Data parser and analysis scripts for the tasks outlined above, so the data processing and validation are automated. 
+
+Scripts for automatic identification of curious events in the recorded data.
 
 ## References
 
