@@ -26,32 +26,32 @@ Figure 4: Example of deviation in data measured on board aircraft (Liulin) in co
 - Experience/knowledge of Artificial Intelligence
 - Experience with data evaluation
 
-# Task description
+## Task description
 Goal of the work is to develop software for intelligent automated fusion of GPS and dosimetric data acquired by AIRDOS and SPACEDOS detectors during aircraft or space flights and subsequent automatic analysis of the data.
 
 The code shall preferably be written in Python 3 language and shall include tests and documentation. 
 
-# Data retrieval and parsing
-## Dosimetry data sources
+## Data retrieval and parsing
+### Dosimetry data sources
 Two types of radiation detectors are utilised for the measurements of radiation field onboard aircraft – AIRDOS F, AIRDOS G. 
 Data recorded by the detector are complemented by following information manually written down by the operator:
 * Date and time of power on (in UTC)
 * Date and time of power off (in UTC) or date and time of detector retrieval if battery is exhausted prior to power off.
 * Aircraft identifier
 
-### AIRDOS F
-The AIRDOS F detector does not have a GPS receiver. Text data file is provided that holds one line for each period of dosimetric measurements. Each line contains time from power on; the time drifts during the course of the measurement.
+#### AIRDOS F/SPACEDOS
+These detector types do not have a GPS receiver. Text data file is provided that holds one line for each period of dosimetric measurements. Each line contains time from power on; the time drifts during the course of the measurement.
 
-### AIRDOS G
+#### AIRDOS G
 Same data are provided, plus the data stream includes NMEA sentences from the GPS receiver where available.
 
-## Position/trajectory information from ADS-B
+### Position/trajectory information from ADS-B
 Aircraft identifier and date of power on/off shall be used to retrieve flight data recorded by ADS-B receivers participating in the FlightAware and Flightradar24 projects for all flights of the aircraft in the power-on/retrieval time period.
 
-# Automatic fusion and processing 
+### Automatic data fusion and processing 
 Key part of this work is automated augmentation of the dosimetric data by date/time and position information and subsequently validation and analysis of the resulting data set.
 
-This will include:
+**This will include:**
 * Tagging of on-the-ground and in-flight periods in the dosimetric data.
 * Matching of the in-flight periods to the flight trajectory and absolute date/time data from GPS and ADS-B databases. 
 * Validation of the data and identification of cases where manual inspection will be required (e.g. the abnormality can not be automatically identified). In some cases, the ADS-B data, GPS data or even the radiation detector data might be corrupted, invalid or unavailable. This shall be accounted for. 
