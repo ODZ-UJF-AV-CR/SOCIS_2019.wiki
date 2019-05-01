@@ -29,7 +29,7 @@ Figure 4: Example of deviation in data measured on board aircraft (Liulin) in co
 ## Task description
 Goal of the work is to develop software for intelligent automated fusion of GPS and dosimetric data acquired by AIRDOS and SPACEDOS detectors during aircraft or space flights and subsequent automatic analysis of the data.
 
-The code shall preferably be written in Python 3 language and shall include tests and documentation. 
+The code shall preferably be written in Python 3 language and shall include tests and documentation.
 
 ## Data retrieval and parsing
 ### Dosimetry data sources
@@ -60,11 +60,13 @@ Key part of this work is automated augmentation of the dosimetric data by date/t
 * Dosimetric variables shall be evaluated for valid data. These are simply computed from the detector-recorded data using provided procedures.
 * For every single flight, data shall be written out with the detector-recorded data augmented by dosimetric variables, position, vertical rigidity, date/time information and tag describing validation result of the data record.
 
+Dosimetric data will depend on position and altitude. However, they also change in time depending on the space weather situation and possibly other factors such as environment factors (plane type, stage of flight, lightning occurence). Features of interest will be identified in cooperation with the task mentors.
+
 ## Expected results
 
-Data parser and analysis scripts for the tasks outlined above, so the data processing and validation are automated. 
+Scripts in a git repository that will fullfill the tasks outlined above.
 
-Scripts for automatic identification of curious events in the recorded data.
+This shall be demonstrated on provided sample data set and tuned for routine operation.
 
 ## References
 
