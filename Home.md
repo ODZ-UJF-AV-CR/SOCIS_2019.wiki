@@ -21,7 +21,7 @@ Figure 3: Ambient Doserate measured by dosimeter on board aircraft.
 ![Forbush Decrease](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SOCIS_2019/master/src/FD.png)
 Figure 4: Example of deviation in data measured on board aircraft (Liulin) in comparison with on ground data from Neutron Monitor (NM LMKS).
 
-### Requirements
+## Requirements
 - Python
 - Experience/knowledge of Artificial Intelligence
 - Experience with data evaluation
