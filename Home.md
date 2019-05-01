@@ -7,7 +7,7 @@
 
 ## Brief description of the problem
 
-AIRDOS/SPACEDOS (Fig. 1 and Fig. 2) are open source detectors of cosmic rays used for measurement on board aircraft and spacecraft. Measured data contains information on energy deposition spectra that are used for calculation of absorbed dose in Silicon which is by calibration converted to the dosimetric quantities for evaluation of radiation risk of aircraft/spacecraft crew (Fig. 3). Further, measurements on board aircraft/spacecraft enables us to study the regular and irregular fluctuations of cosmic rays caused by the space weather (Fig. 4). In contrast to on-ground continuous measurements, the advantage of in-flight measurements is that the measured data are obtained above a significant shielding layer of air.
+AIRDOS/SPACEDOS (Fig. 1 and Fig. 2) are open source detectors of cosmic rays used for measurement on board aircraft and spacecraft. Measured data contains information on energy deposition spectra that are used for calculation of absorbed dose in silicon which is by calibration converted to the dosimetric quantities for evaluation of radiation risk of aircraft/spacecraft crew (Fig. 3). Further, measurements on board aircraft/spacecraft enables us to study the regular and irregular fluctuations of cosmic rays caused by the space weather (Fig. 4). In contrast to on-ground continuous measurements, the advantage of in-flight measurements is that the measured data are obtained above a significant shielding layer of air.
 
 ![AIRDOS](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SOCIS_2019/master/src/AIRDOS01A_box_front.JPG)
 Figure 1: AIRDOS dosimeter.
@@ -33,7 +33,7 @@ The code shall preferably be written in Python 3 language and shall include test
 
 ## Data retrieval and parsing
 ### Dosimetry data sources
-AIRDOS-type are utilised for the measurements of radiation field onboard aircraft. Whereas AIRDOS G also has a GPS receiver, the AIRDOS F and SPACEDOS models entirely rely on external sources for absolute date/time and position data.
+AIRDOS-type are utilised for the measurements of radiation field on board aircraft. Whereas AIRDOS G also has a GPS receiver, the AIRDOS F and SPACEDOS models entirely rely on external sources for absolute date/time and position data.
 
 Data recorded by the detector are also complemented by the following information manually written down by  the operator:
 * Date and time of power on (in UTC)
