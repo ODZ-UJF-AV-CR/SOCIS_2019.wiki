@@ -33,7 +33,7 @@ The code shall preferably be written in Python 3 language and shall include test
 
 ## Data retrieval and parsing
 ### Dosimetry data sources
-AIRDOS-type are utilised for the measurements of radiation field onboard aircraft. Whereas AIRDOS G also has a GPS receiver, the AIRDOS F and SPACEDOS models fully rely on external sources for absolute date/time and position data.
+AIRDOS-type are utilised for the measurements of radiation field onboard aircraft. Whereas AIRDOS G also has a GPS receiver, the AIRDOS F and SPACEDOS models entirely rely on external sources for absolute date/time and position data.
 
 Data recorded by the detector are also complemented by the following information manually written down by  the operator:
 * Date and time of power on (in UTC)
@@ -41,32 +41,34 @@ Data recorded by the detector are also complemented by the following information
 * Aircraft identifier
 
 #### AIRDOS F/SPACEDOS
-These detector types do not have a GPS receiver. Text data file is provided that holds one line for each period of dosimetric measurements. Each line contains time from power on; the time drifts during the course of the measurement.
+These detector types do not have a GPS receiver. A text data file is provided that holds one line for each period of dosimetric measurements. Each line contains time from power on; the time drifts during the measurement.
 
 #### AIRDOS G
 Same data are provided, plus the data stream includes NMEA sentences from the GPS receiver where available.
 
 ### Position/trajectory information from ADS-B
-Aircraft identifier and date of power on/off shall be used to retrieve flight data recorded by ADS-B receivers participating in the FlightAware and Flightradar24 projects for all flights of the aircraft in the power-on/retrieval time period.
+Aircraft identifier and date of power on/off shall be used to retrieve flight data recorded by ADS-B receivers participating in the FlightAware and Flightradar24 projects for all flights of the aircraft in the power-on/retrieval period.
 
 ### Automatic data fusion and processing 
-Key part of this work is automated augmentation of the dosimetric data by date/time and position information and subsequently validation and analysis of the resulting data set.
+The key part of this work is the automated augmentation of the dosimetric data by date/time and position information and subsequently validation and analysis of the resulting data set.
 
 **This will include:**
 * Tagging of on-the-ground and in-flight periods in the dosimetric data.
 * Matching of the in-flight periods to the flight trajectory and absolute date/time data from GPS and ADS-B databases. 
-* Validation of the data and identification of cases where manual inspection will be required (e.g. the abnormality can not be automatically identified). In some cases, the ADS-B data, GPS data or even the radiation detector data might be corrupted, invalid or unavailable. This shall be accounted for. 
+* Validation of the data and identification of cases where a manual inspection will be required (e.g. the abnormality can not be automatically identified). In some cases, the ADS-B data, GPS data or even the radiation detector data might be corrupted, invalid or unavailable. This shall be accounted for. 
 * Vertical cutoff rigidity shall be computed for every record.
 * Dosimetric variables shall be evaluated for valid data. These are simply computed from the detector-recorded data using provided procedures.
-* For every single flight, data shall be written out with the detector-recorded data augmented by dosimetric variables, position, vertical rigidity, date/time information and tag describing validation result of the data record.
+* For every single flight, data shall be written out with the detector-recorded data augmented by dosimetric variables, position, vertical rigidity, date/time information and a tag describing validation result of the data record.
 
-Dosimetric data will depend on position and altitude. However, they also change in time depending on the space weather situation and possibly other factors such as environment factors (plane type, stage of flight, lightning occurence). Features of interest will be identified in cooperation with the task mentors.
+Dosimetric data will depend on position and altitude. However, they also change in time depending on the space weather situation and possibly other factors such as environment factors (plane type, stage of flight, lightning occurrence). Features of interest will be identified in cooperation with the task mentors.
 
 ## Expected results
 
-Scripts in a git repository that will fullfill the tasks outlined above.
+Scripts in a git repository that will fulfil the tasks outlined above.
 
-This shall be demonstrated on provided sample data set and tuned for routine operation.
+This shall be demonstrated on a provided sample data set and tuned for routine operation.
+
+Automatic identification of abnormalities/unexpected radiation events in the data recorded by the AIRDOS type detectors.
 
 ## References
 
