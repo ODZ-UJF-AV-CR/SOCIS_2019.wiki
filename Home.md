@@ -33,8 +33,9 @@ The code shall preferably be written in Python 3 language and shall include test
 
 ## Data retrieval and parsing
 ### Dosimetry data sources
-Two types of radiation detectors are utilised for the measurements of radiation field onboard aircraft – AIRDOS F, AIRDOS G. 
-Data recorded by the detector are complemented by following information manually written down by the operator:
+AIRDOS-type are utilised for the measurements of radiation field onboard aircraft. Whereas AIRDOS G also has a GPS receiver, the AIRDOS F and SPACEDOS models fully rely on external sources for absolute date/time and position data.
+
+Data recorded by the detector are also complemented by the following information manually written down by  the operator:
 * Date and time of power on (in UTC)
 * Date and time of power off (in UTC) or date and time of detector retrieval if battery is exhausted prior to power off.
 * Aircraft identifier
