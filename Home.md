@@ -15,10 +15,10 @@ Figure 1: AIRDOS dosimeter.
 ![SPACEDOS](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SOCIS_2019/master/src/spacedos.jpg)
 Figure 2: SPACEDOS dosimeter.
 
-![Ambient Doserate](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SOCIS_2019/master/src/dosemap.png)
-Figure 3: Ambient Doserate measured by dosimeter on board aircraft.
+![Ambient dose rate](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SOCIS_2019/master/src/dosemap.png)
+Figure 3: Ambient dose rate measured by dosimeter on board aircraft.
 
-![Forbush Decrease](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SOCIS_2019/master/src/FD.png)
+![Forbush decrease](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SOCIS_2019/master/src/FD.png)
 Figure 4: Example of deviation in data measured on board aircraft (Liulin) in comparison with on ground data from Neutron Monitor (NM LMKS).
 
 ## Requirements
