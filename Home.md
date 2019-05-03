@@ -13,13 +13,13 @@ AIRDOS/SPACEDOS (Fig. 1 and Fig. 2) are open source detectors of cosmic rays use
 Figure 1: AIRDOS dosimeter.
 
 ![SPACEDOS](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SOCIS_2019/master/src/spacedos.jpg)
-Figure 2: SPACEDOS dosimeter.
+Figure 2: SPACEDOS dosimeter. A compact variant of AIRDOS developed for space applications.
 
 ![Ambient dose rate](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SOCIS_2019/master/src/dosemap.png)
 Figure 3: Ambient dose rate measured by dosimeter on board aircraft.
 
 ![Forbush decrease](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SOCIS_2019/master/src/FD.png)
-Figure 4: Example of deviation in data measured on board aircraft (Liulin) in comparison with on ground data from Neutron Monitor (NM LMKS).
+Figure 4: Example of deviation in data measured on board aircraft (Liulin) in comparison with on ground data from Neutron Monitor (NM at Lomnicky Stit in Slovakia). AIRDOS and Liulin provide comparable results.
 
 ## Requirements
 - Python
